@@ -1,0 +1,12 @@
+<div class="top-selling-plans">
+  <div class="container">
+    <h2>Online Top Selling Plans</h2>
+    <div class="plans-grid">
+      <div class="plan-card" *ngFor="let plan of sellingPlans">
+        <h3>{{ plan.name }}</h3>
+        <p>{{ plan.description }}</p>
+        <button>Learn More</button>
+      </div>
+    </div>
+  </div>
+</div>

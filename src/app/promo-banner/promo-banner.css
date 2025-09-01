@@ -1,0 +1,28 @@
+/* Promo Banner Styles */
+.promo-banner {
+  background-color: #002b5c;
+  color: white;
+  padding: 20px 0;
+}
+
+.promo-banner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.promo-banner h3 {
+  margin: 0;
+  font-weight: normal;
+}
+
+.buy-now-btn {
+  background-color: #d9534f;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  white-space: nowrap; /* Prevents button text from wrapping */
+}

@@ -1,0 +1,27 @@
+<div class="chatbot-container">
+  <!-- Chat Window -->
+  <div class="chat-window" [class.open]="isChatOpen">
+    <div class="chat-header">
+      <h4>HDFC Life Assistant</h4>
+      <button class="close-btn" (click)="toggleChat()">×</button>
+    </div>
+    <div class="chat-body">
+      <!-- Example messages -->
+      <div class="message received">
+        <p>Hello! How can I help you today?</p>
+      </div>
+      <div class="message sent">
+        <p>I want to know about term plans.</p>
+      </div>
+    </div>
+    <div class="chat-footer">
+      <input type="text" placeholder="Type a message...">
+      <button class="send-btn">Send</button>
+    </div>
+  </div>
+
+  <!-- Chatbot Icon -->
+  <div class="chatbot-icon" (click)="toggleChat()">
+    <img src="https://img.icons8.com/color/48/000000/chat--v1.png" alt="Chatbot Icon">
+  </div>
+</div>
